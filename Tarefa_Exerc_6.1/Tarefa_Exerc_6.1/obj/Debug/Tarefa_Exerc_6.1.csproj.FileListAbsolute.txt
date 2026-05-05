@@ -1,0 +1,7 @@
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\bin\Debug\Tarefa_Exerc_6.1.exe.config
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\bin\Debug\Tarefa_Exerc_6.1.exe
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\bin\Debug\Tarefa_Exerc_6.1.pdb
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\obj\Debug\Tarefa_Exerc_6.1.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\obj\Debug\Tarefa_Exerc_6.1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\obj\Debug\Tarefa_Exerc_6.1.exe
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Tarefa_Exerc_6.1\Tarefa_Exerc_6.1\obj\Debug\Tarefa_Exerc_6.1.pdb

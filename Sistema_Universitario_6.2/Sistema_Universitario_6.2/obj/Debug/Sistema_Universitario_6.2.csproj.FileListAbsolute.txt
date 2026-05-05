@@ -1,0 +1,7 @@
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\bin\Debug\Sistema_Universitario_6.2.exe.config
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\bin\Debug\Sistema_Universitario_6.2.exe
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\bin\Debug\Sistema_Universitario_6.2.pdb
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\obj\Debug\Sistema_Universitario_6.2.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\obj\Debug\Sistema_Universitario_6.2.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\obj\Debug\Sistema_Universitario_6.2.exe
+C:\Users\hp\Desktop\TRABALHO DE POO_MTP\TAREFA 2\Sistema_Universitario_6.2\Sistema_Universitario_6.2\obj\Debug\Sistema_Universitario_6.2.pdb
